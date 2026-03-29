@@ -12,3 +12,4 @@ Honestly after this it's just a matter of lots of iterations and tweaking.
 
 # Tips
 ## TURN HISTORY ON
+Save yourself lots of headaches and pain by turning history. This lets you tweak previous changes and see what you've done over time.
