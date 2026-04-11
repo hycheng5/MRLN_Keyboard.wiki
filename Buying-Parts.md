@@ -5,6 +5,7 @@ NOTE: I used Cipulot's PCB which has a larger whole for the pcb screws because o
 
 
 This is what I used for the screws:
+
 NOTE: I used 5mm length screws even thought the plato plate website recommends 4mm mainly to offset the washers I had to add. 
 [1.4 x 5mm screws](https://www.amazon.com/PHITUODA-Machine-Stainless-Phillips-Screw/dp/B0CTMLQM4X/ref=sr_1_1?crid=24PPLOVMKOXCD&dib=eyJ2IjoiMSJ9.JUL5EO8y3zTfQSXt4NGFmtUuVKT0U5IOFIpMes2EsnE19ViOSQqXTawsB4Jws2lIjtTv0VRgPZ1Pkqw-bs-9HsLQYmELMc4pORds6mqyJw8PpDjB8d0U1FaIIFty2iXn9UCqsQ7PB6ZqctuDGwWxS7GOLKhjnln2GOwvW3IQhiPckydfDyy1i3WW82GEY7MQfvrYXSxMe8klYBt7Q_CRRqoqmPBsbtuTe9mERsPwnSflyYwntz4JDtaGU-HHayKIB7fs_SiToQ6BULcHCliTlMs1OfGNPYDx_UIq0s_vyIs.9GJcRRTKu3vOY_D6EhnzZAOMICFt6KkFmUv_0tzrEis&dib_tag=se&keywords=1.4m%2Bx%2B3mm%2Bscrews&qid=1775871274&s=hi&sprefix=1.4m%2Bx%2B3mm%2Bscrew%2Ctools%2C161&sr=1-1&th=1)
 
