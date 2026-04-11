@@ -17,3 +17,6 @@ This is what I used for the threads:
 
 [Heat inserts](amazon.com/ZWMSSLL-Heat-Set-M1-4x2-5x2-3mm-200Pieces-Components/dp/B0DFWRKG5Y/ref=sr_1_2?crid=1H7QK86OLMI1P&dib=eyJ2IjoiMSJ9.V62HQJnBX-CaP8Xwl7iEwnhQnwaboWTcsoPQWDDVNmBGFRnN1kBGQoACN9dwxP7hfAThUMoGIG3iKZtquc8rQcPBhNTs5kwe39gogvI-1_FfmTUdhMZsTIFvf60IIXnGFLTilawvEbH9e9WNw0NAIQp7ZAUiescXXE5LwX8tvmn0pMhFKMM-xaS01op54dnL3yLhYRGa_AjqkEyFFVE3pFTN-2Pbmyx3H-VC3OGCyhSNz8TCKte8_uGlmMBBpevw_Jodi7gEvkH_OQvtBhtX-T6wqF3sbPb_9KB0ObYe9Ew.ptWZcswcM9A1DgdIrmyxl0xVfpHFfgIS240rnNp_S4w&dib_tag=se&keywords=1.4mm+heat+inserts&qid=1775871197&s=hi&sprefix=1.4mm+heat+insert%2Ctools%2C185&sr=1-2)
 
+For the washers I used some that I already had but they're meant for 2m screws. 
+
+
